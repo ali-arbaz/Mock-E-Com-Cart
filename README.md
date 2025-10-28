@@ -34,6 +34,5 @@ https://shopxreact.web.app/
 or
 https://shopxreact.firebaseapp.com/
 
-## Preview -
-![image](https://github.com/DebasmitaMallick/React-e-Commerce-Website/assets/67649413/58c4127e-012b-4288-8aac-153c57f549f1)
+
 
